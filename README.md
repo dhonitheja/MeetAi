@@ -73,5 +73,3 @@ npm start
 
 ---
 
-## ⚖️ License
-Proprietary. All rights reserved. For commercial licensing, contact [dhonitheja@example.com].
